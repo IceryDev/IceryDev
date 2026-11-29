@@ -32,8 +32,8 @@ A KRunner plugin that allows passing parameters to custom bash scripts.
 
 ## Languages & Tools:
 <p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=java,dart,arduino,python,cs,cpp,md,r,assembly,jupyter" />
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=linux,processing,flutter,pycharm,idea,unity,maven,notion,obsidian,vscode,visualstudio,aseprite,freecad" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=java,arduino,python,c,cpp,cs,md,r,assembly,jupyter" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=linux,processing,pycharm,idea,unity,maven,notion,obsidian,vscode,visualstudio,aseprite,freecad" />
 </p>
 
 ###### Favourite Languages: C++ & ARM Asm
